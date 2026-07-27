@@ -1,12 +1,6 @@
-from categoria import buscar_categoria_por_id
+from licenca import versao_pro
 
-id_categoria = int(input("Digite o código da categoria: "))
-
-categoria = buscar_categoria_por_id(id_categoria)
-
-if categoria:
-    print(f"Código: {categoria[0]}")
-    print(f"Nome: {categoria[1]}")
-    print(f"Natureza: {categoria[2]}")
+if versao_pro():
+    print("Versão PRO")
 else:
-    print("Categoria não encontrada.")
+    print("Versão FREE")
